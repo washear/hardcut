@@ -42,3 +42,11 @@
 在线搜音效需要免费注册 [Freesound](https://freesound.org) 拿API钥匙填入设置；不填也能用内置音效库和其他全部功能。其他功能开箱直接用。
 
 别人收费的我们免费。现阶段免费，未定版。
+
+## 下载 v0.1.0（首版）
+版本号从最小的0.1.0开始，以后小改0.1.1往上加。
+
+- 电脑版：https://github.com/washear/hardcut/releases/download/v0.1.0/HardCut-Desktop.zip
+- Windows版：https://github.com/washear/hardcut/releases/download/v0.1.0/HardCut-Windows.zip
+- Mac版：https://github.com/washear/hardcut/releases/download/v0.1.0/HardCut.dmg
+- 安卓版：https://github.com/washear/hardcut/releases/download/v0.1.0/HardCut-Android.apk
